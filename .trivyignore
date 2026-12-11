@@ -1,0 +1,5 @@
+# Spring Framework 6.2.x : correctif open source disponible uniquement en 7.0.9.
+# Non exploitable ici : l'application n'utilise ni XsltView ni SSE avec fragments de vue.
+# Risque accepté, à réévaluer lors de la migration vers Spring Boot 4.
+CVE-2026-47884 exp:2027-06-30
+CVE-2026-47890 exp:2027-06-30
